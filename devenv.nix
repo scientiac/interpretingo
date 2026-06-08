@@ -14,7 +14,7 @@
 
   # https://devenv.sh/scripts/
   scripts.hello.exec = ''
-    echo hello $USER
+    echo Hello, $USER!
   '';
 
   # https://devenv.sh/basics/
